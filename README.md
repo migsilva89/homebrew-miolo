@@ -1,6 +1,6 @@
 # homebrew-miolo
 
-Homebrew tap for [Miolo](https://miolo.migsilva.dev), personal AI agents for Mac and Windows: bots that work in spaces, ask before they act, and share one brain.
+Homebrew tap for [Miolo](https://mioloai.com), personal AI agents for Mac and Windows: bots that work in spaces, ask before they act, and share one brain.
 
 ## Install
 

@@ -5,7 +5,7 @@ cask "miolo" do
   url "https://github.com/migsilva89/miolo/releases/download/v#{version}/Miolo.dmg"
   name "Miolo"
   desc "Personal AI agents that work in spaces and share one brain"
-  homepage "https://miolo.migsilva.dev/"
+  homepage "https://mioloai.com/"
 
   livecheck do
     url :url
