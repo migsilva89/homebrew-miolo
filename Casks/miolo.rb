@@ -1,6 +1,6 @@
 cask "miolo" do
-  version "0.1.65"
-  sha256 "64686428cfbdced266657eabe11623370d5b974d07839fd056f424898b8c05ff"
+  version "0.1.66"
+  sha256 "663a91be802df6506fdbdbea2b44a26c1139ceefc456a0b2046dc5a836639174"
 
   url "https://github.com/migsilva89/miolo/releases/download/v#{version}/Miolo.dmg"
   name "Miolo"
